@@ -3,9 +3,9 @@ entries:
   kyverno-policies:
   - apiVersion: v2
     appVersion: "1.0"
-    created: "2026-11-30T03:04:02.829823746Z"
+    created: "2026-12-07T03:03:53.154478902Z"
     description: A Helm chart to deploy kyverno policies for TenneT
-    digest: aef85f3fab027a5e3f00185bddd035be8fa03341d629c72faa43f8d7e8e478f9
+    digest: 14aa22044331613671aede637fe48ad661165f5bb8e94b677387c2ac0f07a1d4
     name: kyverno-policies
     type: application
     urls:
@@ -13,7 +13,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: "1.0"
-    created: "2026-11-30T03:04:02.829525764Z"
+    created: "2026-12-07T03:03:53.154115515Z"
     description: A Helm chart to deploy kyverno policies for TenneT
     digest: 77068fb7ba5eba516e70c89d04d1b114d2da0da467349e8da70eaa51872bf04b
     name: kyverno-policies
@@ -21,4 +21,4 @@ entries:
     urls:
     - https://nirmata.github.io/tennet-helm-chart/kyverno-policies-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-30T03:04:02.828675672Z"
+generated: "2026-12-07T03:03:53.153150845Z"
